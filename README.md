@@ -18,4 +18,6 @@ Reverse conversion:
 cargo run --quiet -- 1994 --to roman
 ```
 
+Exit code 2 means invalid input or bad arguments.
+
 Tests: `cargo test`.
